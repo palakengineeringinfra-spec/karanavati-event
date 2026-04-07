@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Karanavati Event</title>
+</head>
+
+<body style="text-align:center; font-family:Arial; background:#f5f5f5;">
+
+  <h1>Karanavati University</h1>
+  <h3>Gandhinagar Event Registration</h3>
+
+  <img src="event.jpg" width="250"><br><br>
+
+  <input type="text" placeholder="Full Name"><br><br>
+  <input type="email" placeholder="Email"><br><br>
+
+  <select>
+    <option>Tech Fest</option>
+    <option>Cultural Fest</option>
+  </select><br><br>
+
+  <button onclick="done()">Register</button>
+
+  <p id="msg"></p>
+
+  <script>
+    function done() {
+      document.getElementById("msg").innerText = "Registered Successfully!";
+    }
+  </script>
+
+</body>
+</html>
